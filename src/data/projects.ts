@@ -83,6 +83,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "smokndudz",
+    title: "Smok'n Dudz",
+    description:
+      "Logo and website for a smoke shop in Bensalem, Pennsylvania, with a branded rewards app on the way",
+    image: "/images/projects/smokndudz.webp",
+    href: "https://smokndudz.com",
+    featured: true,
+    status: ProjectStatus.Completed,
+    tags: ["Retail", "Logo Design", "Next.js"],
+  },
+  {
     id: "naz-group",
     slug: "naz-group",
     title: "NAZ Group of PA",

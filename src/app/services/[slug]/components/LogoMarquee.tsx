@@ -11,6 +11,7 @@ const logos = [
   {src: "/images/home/clients/isaacc18.webp", alt: "ISAACC18", href: "https://www.isaacc18.org"},
   {src: "/images/home/clients/charge-the-coast.png", alt: "Charge The Coast", href: "https://www.chargethecoast.com"},
   {src: "/images/home/clients/naz-group-logo.png", alt: "NAZ Group of PA", href: "https://www.nazgroupusa.com"},
+  {src: "/images/home/clients/smokndudz-logo.png", alt: "Smok'n Dudz", href: "https://smokndudz.com"},
 ];
 
 export default function LogoMarquee() {
