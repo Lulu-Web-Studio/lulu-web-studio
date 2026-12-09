@@ -98,7 +98,7 @@ export const projects: Project[] = [
     slug: "naz-group",
     title: "NAZ Group of PA",
     description:
-      "Website and print flyer for an ODP-certified disability services provider serving five Pennsylvania counties",
+      "Website and print materials for an ODP-certified disability services provider serving five Pennsylvania counties",
     image: "/images/projects/naz-group.webp",
     href: "https://www.nazgroupusa.com",
     featured: true,
@@ -112,11 +112,11 @@ export const projects: Project[] = [
       problem:
         "NAZ Group of PA supports adults with intellectual and developmental disabilities and autism through Pennsylvania's Office of Developmental Programs. Families and support coordinators needed a clear way to understand the services, check ODP eligibility and waivers, and reach the team quickly. The provider also needed printed material that its team could share in the community.",
       approach:
-        "We built the site around the questions families ask first: what services are offered, who qualifies through ODP, and how to get started. Dedicated pages cover in-home and community services, nursing, and respite, along with an ODP and waivers guide and a resources page. Every page has a call to action with the phone number. To match the website, we designed a letter-size flyer with the same brand, a summary of services, and a QR code that links to the site.",
+        "We built the site around the questions families ask first: what services are offered, who qualifies through ODP, and how to get started. Dedicated pages cover in-home and community services, nursing, and respite, along with an ODP and waivers guide and a resources page. Every page has a call to action with the phone number. To match the website, we designed a letter-size flyer with the same brand, a summary of services, and a QR code that links to the site, plus a quarter-page handout version and a branded letterhead.",
       results: [
         {metric: "5", label: "Pennsylvania counties served"},
         {metric: "3", label: "Dedicated service pages"},
-        {metric: "1", label: "Print-ready flyer to match the website"},
+        {metric: "3", label: "Print pieces to match the website"},
       ],
       marketing: [
         {
@@ -125,6 +125,20 @@ export const projects: Project[] = [
             "A letter-size flyer covering services, the Individual Support Plan approach, leadership, and a QR code that links to the website.",
           image: "/images/projects/naz-group-flyer.webp",
           href: "/files/naz-group-flyer.pdf",
+        },
+        {
+          title: "Quarter-Page Flyer",
+          description:
+            "A 4.25 × 5.5 in handout version of the flyer with the three services, counties and languages, and the same QR code.",
+          image: "/images/projects/naz-group-quarter-flyer.webp",
+          href: "/files/naz-group-quarter-flyer.pdf",
+        },
+        {
+          title: "Letterhead",
+          description:
+            "A branded letter-size letterhead with the logo, contact details, and service area, delivered as a print-ready PDF and an editable Word template.",
+          image: "/images/projects/naz-group-letterhead.webp",
+          href: "/files/naz-group-letterhead.pdf",
         },
       ],
       techStack: ["Next.js", "Tailwind CSS", "Sanity"],
