@@ -85,7 +85,7 @@ export async function generateMetadata(props: {
   const canonical = `/services/${service.slug}`;
 
   return {
-    title: {absolute: service.seoTitle},
+    title: service.seoTitle,
     description: service.seoDescription,
     alternates: {canonical},
     openGraph: {

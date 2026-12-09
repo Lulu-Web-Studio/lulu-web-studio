@@ -72,7 +72,9 @@ export default function AboutContent() {
               Lulu Web Studio started in college, out of a knack for noticing what made a
               page work — what looked good, and what people actually wanted to see and click
               on. That instinct is still the foundation of every site we build: design paired
-              with real engineering, so it looks right and performs.
+              with real engineering, so it looks right and performs. Today the studio is based
+              in Philadelphia, working with local businesses across the city and its suburbs and
+              with clients across the country.
             </SecondaryText>
           </motion.div>
 

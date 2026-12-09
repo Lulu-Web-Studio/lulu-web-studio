@@ -142,7 +142,7 @@ export const projects: Project[] = [
         },
       ],
       techStack: ["Next.js", "Tailwind CSS", "Sanity"],
-      seoTitle: "NAZ Group of PA Website & Flyer Case Study | Lulu Web Studio",
+      seoTitle: "NAZ Group of PA Website & Flyer Case Study",
       seoDescription:
         "See how Lulu Web Studio built the NAZ Group of PA website and a matching print flyer for an ODP-certified disability services provider in Pennsylvania.",
     },
@@ -301,7 +301,7 @@ export const projects: Project[] = [
         },
       ],
       techStack: ["Next.js", "Tailwind CSS", "Vercel", "Sanity", "Structured Data"],
-      seoTitle: "Facial Surgery Center Website Case Study | Lulu Web Studio",
+      seoTitle: "Facial Surgery Center Website Case Study",
       seoDescription:
         "See how Lulu Web Studio redesigned The Facial Surgery Center website with detailed treatment pages, surgeon profiles, local pages, and clear patient pathways.",
     },

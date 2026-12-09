@@ -2,7 +2,7 @@ import {Suspense} from "react";
 import BookingPicker from "./BookingPicker";
 import {calEventOptions, getCalEventUrl} from "@/lib/cal";
 
-export default function ContactBooking() {
+export default function ContactBooking({headingAs: Heading = "h2"}: {headingAs?: "h1" | "h2"}) {
   const events = calEventOptions.map((event) => ({
     ...event,
     embedUrl: getCalEventUrl(event.eventSlug),
@@ -18,9 +18,9 @@ export default function ContactBooking() {
           <p className="mb-4 text-xs uppercase tracking-[0.3em] text-neutral-500 sm:text-sm">
             Book a Call
           </p>
-          <h2 className="max-w-3xl text-4xl font-bold tracking-tight text-neutral-900 md:text-5xl">
+          <Heading className="max-w-3xl text-4xl font-bold tracking-tight text-neutral-900 md:text-5xl">
             Pick the kind of help you actually need
-          </h2>
+          </Heading>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600">
             Free general calls are for planning websites, apps, AI integrations, SEO,
             automations, and new digital projects. Paid debugging calls are working

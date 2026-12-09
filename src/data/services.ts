@@ -47,12 +47,24 @@ export const services: Service[] = [
         heading: "Custom Ecommerce Website Development",
         body: "For stores and service businesses that sell online, custom ecommerce website development can include product pages, checkout planning, payment integrations, inventory-friendly structure, conversion-focused layouts, and room for future marketing campaigns.",
       },
+      {
+        heading: "What a Custom Website Costs",
+        body: "Our custom websites start at $1,500. The final price depends on how many pages you need, custom features, ecommerce, and integrations, and you get a fixed quote after a short discovery call, so there are no surprises mid-project. After launch, hosting starts at $29/month, and our $99/month Growth plan adds technical SEO upkeep, Google Business Profile management, and a monthly report.",
+      },
+      {
+        heading: "What You Get at Launch",
+        body: "Every site launches mobile-friendly and fast, with contact and quote forms that deliver straight to your inbox, on-page SEO already in place (titles, meta descriptions, schema, and internal links), and a content management system wherever you'll want to edit pages yourself. We handle the domain, hosting, and SSL setup so launch day is uneventful.",
+      },
+      {
+        heading: "A Philadelphia Studio Working Nationwide",
+        body: "Lulu Web Studio is based in Philadelphia. We work with businesses across the city, Bucks County, and Montgomery County, where meeting in person is easy, and with clients across the US over video calls. Either way, you work directly with the people designing and building your site.",
+      },
     ],
     faqs: [
       {
         question: "How much does it cost to have a custom website built?",
         answer:
-          "The cost of a custom website depends on the number of pages, design complexity, copywriting, ecommerce needs, integrations, and post-launch support. A small business site is usually simpler than a custom ecommerce website development project with checkout, product management, and advanced workflows.",
+          "Our custom websites start at $1,500. The final cost depends on the number of pages, design complexity, copywriting, ecommerce needs, and integrations, and we give you a fixed quote after a short discovery call. Hosting starts at $29/month after launch.",
       },
       {
         question: "Can ChatGPT build a website?",
@@ -103,6 +115,18 @@ export const services: Service[] = [
       {
         heading: "Local SEO for Businesses That Serve a Service Area",
         body: "For businesses with a physical location or service area, we build out Google Business Profile optimization, local schema, and citation consistency so you show up in the map pack, not just the organic results below it.",
+      },
+      {
+        heading: "One SEO Plan for $1,000 a Month",
+        body: "We offer a single SEO plan instead of tiers. SEO works when keyword research, new content, local listings, link building, and technical fixes happen together, and a cheaper tier would mean leaving part of that out. Every client gets the full program, and ad spend is never part of the fee because SEO doesn't use any.",
+      },
+      {
+        heading: "What Happens Each Month",
+        body: "Each month we publish new content (service pages and blog posts aimed at the searches your customers make), build and clean up local citations, earn links, fix technical issues as they appear, and keep your Google Business Profile active. You get a plain-English report on rankings, traffic, and the leads that came from search.",
+      },
+      {
+        heading: "Local SEO Around Philadelphia",
+        body: "We're based in Philadelphia, so local search in the city, Bucks County, and Montgomery County is where we do a lot of our work. Service-area pages, neighborhood and town targeting, and a well-maintained Google Business Profile are what move businesses into the map pack for nearby searches.",
       },
     ],
     faqs: [
@@ -161,6 +185,14 @@ export const services: Service[] = [
         heading: "Delivered Ready to Use Everywhere",
         body: "Every final logo ships as vector files (SVG, EPS, AI) plus PNG exports, with a brand guidelines document covering color codes, spacing, and usage rules so it looks consistent on your website, packaging, and social channels.",
       },
+      {
+        heading: "Our Logo Design Process",
+        body: "We start with a brand discovery session about your audience, competitors, and how you want to be seen. From there we present multiple distinct concepts, refine the direction you choose with unlimited revisions, and finish by preparing every file and guideline you'll need. You're involved at each step, so the final mark never comes as a surprise.",
+      },
+      {
+        heading: "A Logo That Works at Every Size",
+        body: "A logo has to read on a business card, a storefront sign, a phone screen, and a social media avatar. We test every concept small and large, in color and in one color, so it holds up wherever your brand appears, from your website header to printed flyers and letterhead.",
+      },
     ],
     faqs: [
       {
@@ -217,6 +249,14 @@ export const services: Service[] = [
       {
         heading: "Reliable Scripts, Not Fragile One-Offs",
         body: "Scripts that break silently cost more than the manual work they replaced. We build with error handling, logging, and clear documentation so automations keep running and are easy to hand off or extend later.",
+      },
+      {
+        heading: "How a Scripting Project Works",
+        body: "We start by walking through the manual process with you and the systems involved. Then we scope the automation, quote it, build it against your real data, and test edge cases before handing it over with documentation. If something in your workflow changes later, the script is written so it's straightforward to update.",
+      },
+      {
+        heading: "Who Custom Scripts Are For",
+        body: "Custom scripting makes the most sense when your team repeats the same data work every week: copying orders between platforms, reformatting invoices, cleaning spreadsheets, or reconciling records. If an off-the-shelf tool almost does the job but not quite, a small custom script often closes the gap for less than a new software subscription.",
       },
     ],
     faqs: [
@@ -275,6 +315,14 @@ export const services: Service[] = [
         heading: "From App Idea to Development-Ready Screens",
         body: "Whether you need a prototype, MVP, or full app design, we create screens and design direction that can guide development, investor conversations, or internal planning.",
       },
+      {
+        heading: "How Our App Design Process Works",
+        body: "We begin with the goal of the app and the people who'll use it, then map user flows and wireframes before any visual design. Once the structure feels right, we design the screens, build a clickable prototype you can test on a phone, and organize everything into a design system that developers can build from.",
+      },
+      {
+        heading: "Designing an MVP Without Overbuilding",
+        body: "Most first versions try to do too much. We help you decide which screens and features the first release actually needs, so you can launch, learn from real users, and invest in the next features based on what people use rather than guesses.",
+      },
     ],
     faqs: [
       {
@@ -326,6 +374,10 @@ export const services: Service[] = [
       {
         heading: "From Broken Prototype to Production-Ready",
         body: "Beyond one-off bug fixes, we clean up structure, fix security and data-handling issues common in AI-generated code, and get the app stable enough to actually launch and grow on.",
+      },
+      {
+        heading: "What to Expect From a Debugging Session",
+        body: "Before the call, you share access to the project and a short description of what's broken. During the session we trace the actual cause instead of patching symptoms, fix what can be fixed on the spot, and explain the rest in plain terms. If the app needs more work, you leave with a clear list of what to fix and in what order.",
       },
     ],
     faqs: [
@@ -386,12 +438,16 @@ export const services: Service[] = [
         heading: "Pixel Setup and Conversion Tracking Done Right",
         body: "Most underperforming ad accounts trace back to broken or missing conversion tracking. We set up the Meta Pixel and Conversions API correctly from day one, so the algorithm is optimizing toward real leads and purchases, not guesses.",
       },
+      {
+        heading: "Meta Ads Management Pricing",
+        body: "Meta Ads management is $1,000 per month. That covers strategy, audience targeting, ad creative and copy, Meta Pixel and conversion tracking, ongoing testing, and a monthly performance report. Your ad spend is separate: you pay Meta directly, so you always control and see your budget.",
+      },
     ],
     faqs: [
       {
         question: "How much should I budget for Meta Ads?",
         answer:
-          "Ad spend and management fees are separate, and the right budget depends on your industry, offer, and sales cycle. We typically recommend starting with a testing budget to find what works before scaling spend behind winning campaigns.",
+          "Ad spend and management fees are separate. Our management fee is $1,000/month, and you pay Meta directly for ad spend. The right ad budget depends on your industry, offer, and sales cycle, so we usually start with a testing budget and scale spend behind the campaigns that convert.",
       },
       {
         question: "What's the difference between Facebook Ads and Meta Ads?",
@@ -418,8 +474,73 @@ export const services: Service[] = [
       "Ongoing optimization & reporting",
     ],
     image: "/images/services/meta-ads.jpg",
-    seoTitle: "Meta Ads Management | Facebook & Instagram Advertising",
+    seoTitle: "Meta Ads Management for Facebook & Instagram",
     seoDescription: "Meta Ads management for Facebook and Instagram. Audience targeting, ad creative, pixel setup, and ongoing optimization built around leads and sales.",
+  },
+  {
+    id: "google-ads",
+    slug: "google-ads",
+    number: "08",
+    title: "Google Ads",
+    shortDescription:
+      "Google Ads campaigns that put your business in front of people searching for what you sell.",
+    fullDescription:
+      "Our Google Ads management sets up and runs search campaigns that reach people at the moment they're looking for your services. We handle keyword research, ad copy, bidding, negative keywords, and conversion and call tracking, so your budget goes toward clicks that turn into calls, form fills, and sales.",
+    seoSections: [
+      {
+        heading: "Google Ads Management Built Around Leads",
+        body: "We build campaigns around the searches that bring in paying customers, not just traffic. That means tight keyword groups, ads written for each service, landing pages that match what people searched for, and conversion tracking so every decision is based on leads, not clicks.",
+      },
+      {
+        heading: "Keywords, Bids, and Negative Keywords Managed Every Week",
+        body: "Most wasted ad spend comes from showing up for the wrong searches. We review search terms regularly, add negative keywords, adjust bids toward what converts, and pause what doesn't, so your budget keeps getting more efficient over time.",
+      },
+      {
+        heading: "Conversion and Call Tracking Done Right",
+        body: "If you can't see which ads produce calls and form submissions, you can't improve them. We set up conversion tracking and call tracking from the start, so the monthly report shows exactly what your ad spend brought in.",
+      },
+      {
+        heading: "Google Ads Management Pricing",
+        body: "Google Ads management is $500 per month. That covers campaign setup, keyword research and ad copy, ongoing bid and keyword management, conversion and call tracking, and a monthly performance report. Your ad spend is separate and paid directly to Google, so you always control your budget.",
+      },
+      {
+        heading: "Search Ads for Philadelphia-Area Businesses",
+        body: "For local businesses, Google Ads can target the exact towns and neighborhoods you serve. We're based in Philadelphia and run location-targeted campaigns for businesses in the city, Bucks County, Montgomery County, and beyond.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does Google Ads management cost?",
+        answer:
+          "Our management fee is $500/month. Ad spend is separate and paid directly to Google. We help you set a starting budget based on your market and how much a new customer is worth to you.",
+      },
+      {
+        question: "How fast do Google Ads work?",
+        answer:
+          "Ads can start showing within a day or two of launch. The first few weeks are spent learning which keywords and ads convert, then we shift budget toward what works.",
+      },
+      {
+        question: "Should I run Google Ads or do SEO?",
+        answer:
+          "Google Ads brings traffic immediately but stops when you stop paying. SEO takes longer to build but keeps sending traffic without a per-click cost. Many businesses run ads for leads now while SEO builds long-term visibility.",
+      },
+      {
+        question: "Do I keep ownership of my Google Ads account?",
+        answer:
+          "Yes. The account and its data belong to you. We manage it with access you grant, and you can see everything at any time.",
+      },
+    ],
+    items: [
+      "Campaign setup & keyword research",
+      "Ad copywriting",
+      "Bid & negative keyword management",
+      "Conversion & call tracking",
+      "Location targeting",
+      "Monthly performance reports",
+    ],
+    image: "/images/services/service-page-hero2.jpg",
+    seoTitle: "Google Ads Management Services",
+    seoDescription: "Google Ads management from a Philadelphia studio: keyword research, ad copy, bid management, and conversion tracking for $500/month. Ad spend not included.",
   },
 ];
 

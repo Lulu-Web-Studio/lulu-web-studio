@@ -10,9 +10,12 @@ const SITE_URL = "https://www.luluwebstudio.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Custom Web Design & Development Agency | Lulu Web Studio",
+  title: {
+    default: "Custom Web Design & Development Agency | Lulu Web Studio",
+    template: "%s | Lulu Web Studio",
+  },
   description:
-    "Lulu Web Studio is a US-based digital agency building custom websites, mobile apps, and SEO strategies that help businesses launch, grow, and convert online.",
+    "Lulu Web Studio is a Philadelphia web design studio building custom websites, apps, and SEO for businesses in Philadelphia, Bucks and Montgomery County, and across the US.",
   alternates: {
     canonical: "/",
   },

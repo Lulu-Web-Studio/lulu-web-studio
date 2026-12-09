@@ -92,7 +92,8 @@ export default function HeroParallax() {
                             {/* Right */}
                             <div className="mt-8 md:mt-0 md:w-1/2 text-center md:text-left">
                                 <p className="text-white/90 text-base sm:text-lg leading-relaxed">
-                                    Lulu Web Studio specializes in custom website development and design, solving business challenges with technology and AI.
+                                    Lulu Web Studio is a Philadelphia web design studio specializing in custom website development and design, solving business challenges with technology and AI.
+                                    We work with businesses across Philadelphia, Bucks County, and Montgomery County, and with clients nationwide.
                                     We create stunning websites, mobile apps, and digital marketing solutions that transform businesses.
                                 </p>
                                 <p className="mt-4 sm:mt-6 text-white/90 text-base sm:text-lg leading-relaxed">

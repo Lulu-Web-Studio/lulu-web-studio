@@ -17,74 +17,72 @@ type ServiceCopy = {
   serviceSchemaDescription: string;
 };
 
+// Prices match our published pricing (see /pricing).
+const WEBSITE_STARTING_PRICE = "$1,500";
+const SEO_MONTHLY_PRICE = "$1,000";
+
 const COPY: Record<LocalServiceKind, (city: City) => ServiceCopy> = {
   "custom-website-development": (city) => ({
     heading: `Web Design in ${city.name}, ${city.stateAbbr}`,
-    intro: `Lulu Web Studio designs and builds custom websites for ${city.audienceLabel} — from ${city.industries[0]} to ${city.industries[1]}. Across ${city.metroDescription}, we build fast, mobile-first sites that rank on Google and turn visitors into customers.`,
+    intro: city.webIntro,
     bullets: [
-      `Custom design built around what ${city.industries[0]} and ${city.industries[2]} in ${city.name} actually need`,
+      "Custom design built around your services and customers, not a template",
       "Mobile-first development and accessibility built in",
       "Core Web Vitals optimization for fast load times",
-      "On-page SEO baked into every page (titles, schema, internal links)",
-      "Google Business Profile, local schema, and citation setup",
-      "Ongoing support, hosting, and analytics",
+      "On-page SEO at launch: titles, schema, and internal links",
+      `Google Business Profile and local schema set up for ${city.name}`,
+      "Hosting, support, and updates after launch",
     ],
     faqs: [
       {
         q: `How much does a custom website cost in ${city.name}?`,
-        a: `Most ${city.name} small-business sites we build range from ${city.webDesignPriceRange} depending on scope — number of pages, custom features, e-commerce, and integrations. We provide a fixed quote after a short discovery call.`,
+        a: `Our custom websites start at ${WEBSITE_STARTING_PRICE}. The final price depends on the number of pages, custom features, ecommerce, and integrations, and we give you a fixed quote after a short discovery call. Hosting plans start at $29/month.`,
       },
       {
-        q: `How long does it take to build a website?`,
-        a: `A standard marketing site for a ${city.name} business typically takes 4–8 weeks from kickoff to launch. More complex builds — e-commerce, custom apps, multi-language — take 8–16 weeks.`,
+        q: "How long does it take to build a website?",
+        a: "A standard marketing site typically takes 4–8 weeks from kickoff to launch. Larger builds with ecommerce or custom features take longer, and we agree on a timeline before we start.",
       },
+      city.localFaq,
       {
-        q: `What kinds of ${city.name} businesses do you work with?`,
-        a: `We spend a lot of our time in ${city.metroDescription} working with ${city.industries[0]}, ${city.industries[1]}, and ${city.industries[3]}, alongside independent shops and growing local brands. We tailor the site structure and content strategy to how your specific industry gets found and chosen.`,
-      },
-      {
-        q: `What technology do you build on?`,
-        a: `We default to Next.js, React, and Tailwind CSS hosted on Vercel — the same stack used by some of the fastest sites on the web. For clients who need a CMS, we add Sanity or Shopify. We can also work in WordPress, Wix, and Squarespace.`,
+        q: "What technology do you build on?",
+        a: "We build with Next.js and React, hosted on Vercel, which keeps sites fast and secure. When you need to edit content yourself, we add a CMS such as Sanity.",
       },
     ],
     relatedServiceSlug: "seo",
     relatedServiceLabel: "SEO",
     serviceSchemaName: `Web Design in ${city.name}, ${city.stateAbbr}`,
-    serviceSchemaDescription: `Custom web design and development for ${city.audienceLabel}. Fast, mobile-first websites optimized for SEO and conversion.`,
+    serviceSchemaDescription: `Custom web design and development for ${city.name}, ${city.stateAbbr} businesses from a Philadelphia studio. Fast, mobile-first websites starting at ${WEBSITE_STARTING_PRICE}.`,
   }),
   seo: (city) => ({
     heading: `SEO Services in ${city.name}, ${city.stateAbbr}`,
-    intro: `Lulu Web Studio runs technical, on-page, and local SEO campaigns for ${city.audienceLabel}. We help ${city.industries[0]} and ${city.industries[3]} across ${city.metroDescription} climb the rankings, capture qualified search traffic, and turn it into real revenue.`,
+    intro: city.seoIntro,
     bullets: [
-      `Local SEO targeting ${city.name} metro keywords and the map pack`,
-      "Technical audits — Core Web Vitals, crawlability, structured data",
-      "On-page optimization for every existing page",
-      "Content strategy and topic clusters tied to your services",
-      "Google Business Profile management and review acquisition",
-      "Monthly reporting tied to leads, not just rankings",
+      `Local SEO for the ${city.name} towns and neighborhoods you serve`,
+      "Google Business Profile optimization and directory citations",
+      "Keyword research and strategy for your services and service area",
+      "New content each month: service pages and blog posts",
+      "Link building, technical fixes, and on-page optimization",
+      "Monthly report on rankings, traffic, and leads",
     ],
     faqs: [
       {
         q: `How much does SEO cost in ${city.name}?`,
-        a: `Most ${city.name} clients invest ${city.seoPriceRange} per month for ongoing SEO depending on competition and goals. We also offer one-time audits starting at $1,500 if you just want to know where you stand.`,
+        a: `We offer one SEO plan at ${SEO_MONTHLY_PRICE}/month, not tiers. SEO works when research, content, local listings, links, and technical fixes happen together, so every client gets the full program.`,
       },
       {
-        q: `How long until I see results from SEO?`,
-        a: `Local SEO often produces results in 60–90 days. Competitive national keywords typically take 6–12 months of consistent work to move meaningfully. We report transparently every month so you always see progress.`,
+        q: "How long until I see results from SEO?",
+        a: "Local SEO often shows measurable movement in 60–90 days. More competitive keywords take longer. We report every month so you can see what's moving.",
       },
+      city.localFaq,
       {
-        q: `Do you guarantee #1 rankings?`,
-        a: `No serious SEO agency guarantees rankings — anyone who does is lying. We do guarantee transparent reporting, consistent technical and content work, and steady improvement in qualified organic traffic.`,
-      },
-      {
-        q: `Will SEO work for my industry?`,
-        a: `We've run SEO for ${city.industries[0]}, ${city.industries[1]}, and ${city.industries[2]} in ${city.name} and beyond. If your customers use Google to find services like yours, SEO will work — the only question is how long and how much investment.`,
+        q: "Do you guarantee #1 rankings?",
+        a: "No. Nobody can honestly guarantee rankings. We guarantee consistent work, transparent monthly reporting, and a plan focused on qualified leads rather than vanity metrics.",
       },
     ],
     relatedServiceSlug: "custom-website-development",
     relatedServiceLabel: "Web Design",
     serviceSchemaName: `SEO Services in ${city.name}, ${city.stateAbbr}`,
-    serviceSchemaDescription: `Local, technical, and on-page SEO services for ${city.audienceLabel}. Higher rankings, more qualified traffic, more leads.`,
+    serviceSchemaDescription: `Local SEO for ${city.name}, ${city.stateAbbr} businesses from a Philadelphia studio: Google Business Profile, content, links, and technical SEO for ${SEO_MONTHLY_PRICE}/month.`,
   }),
 };
 
@@ -108,7 +106,7 @@ export function buildLocalServiceJsonLd({kind, city}: LocalServicePageProps) {
         url: pageUrl,
         provider: {"@id": `${SITE_URL}/#business`},
         areaServed: {
-          "@type": "City",
+          "@type": city.name.endsWith("County") ? "AdministrativeArea" : "City",
           name: city.name,
           containedInPlace: {"@type": "State", name: city.state},
         },
@@ -129,7 +127,7 @@ export function buildLocalServiceJsonLd({kind, city}: LocalServicePageProps) {
             "@type": "ListItem",
             position: 2,
             name: kind === "custom-website-development" ? "Web Design" : "SEO",
-            item: `${SITE_URL}/${kind}`,
+            item: `${SITE_URL}/services/${kind}`,
           },
           {"@type": "ListItem", position: 3, name: city.name, item: pageUrl},
         ],
@@ -179,6 +177,28 @@ export default function LocalServicePage({kind, city}: LocalServicePageProps) {
         </div>
       </header>
 
+      {/* About this area */}
+      <section className="max-w-5xl mx-auto px-6 lg:px-12 py-12 md:py-16">
+        <h2 className="text-2xl md:text-3xl font-bold mb-5">{city.local.heading}</h2>
+        <p className="text-white/80 text-lg leading-relaxed max-w-3xl">{city.local.body}</p>
+        <h3 className="text-sm uppercase tracking-widest text-white/60 mt-10 mb-4">Areas we serve in {city.name}</h3>
+        <ul className="flex flex-wrap gap-2">
+          {city.places.map((place) => (
+            <li key={place} className="rounded-full border border-white/20 px-4 py-1.5 text-white/85">{place}</li>
+          ))}
+        </ul>
+        {city.caseStudy && (
+          <Link href={city.caseStudy.href} className="mt-10 flex items-center justify-between gap-6 rounded-2xl bg-white/5 border border-white/10 p-6 hover:border-white/30 transition-colors">
+            <span>
+              <span className="block text-sm uppercase tracking-widest text-white/60 mb-1">{city.name} project</span>
+              <span className="block text-xl font-semibold">{city.caseStudy.title}</span>
+              <span className="block text-white/75 mt-1">{city.caseStudy.summary}</span>
+            </span>
+            <ArrowUpRight className="w-5 h-5 flex-shrink-0" />
+          </Link>
+        )}
+      </section>
+
       {/* What's included */}
       <section className="max-w-5xl mx-auto px-6 lg:px-12 py-12 md:py-20">
         <h2 className="text-2xl md:text-3xl font-bold mb-8">
@@ -227,9 +247,8 @@ export default function LocalServicePage({kind, city}: LocalServicePageProps) {
             {otherKindLabel} in {city.name}
           </h2>
           <p className="text-white/80 mb-6 max-w-2xl">
-            Pairing {kind === "custom-website-development" ? "a new website" : "SEO"} with{" "}
-            {kind === "custom-website-development" ? "ongoing SEO" : "a modern website"} is how most of
-            our {city.name} clients compound results. See how we can help.
+            A new website and ongoing SEO work best together: the site turns visitors into leads, and SEO
+            brings more of the right visitors to it.
           </p>
           <Link
             href={`/${otherKind}/${city.slug}`}

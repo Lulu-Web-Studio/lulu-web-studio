@@ -8,12 +8,30 @@
       "url": "https://www.luluwebstudio.com",
       "logo": "https://www.luluwebstudio.com/logo.png",
       "image": "https://www.luluwebstudio.com/og-image.png",
-      "description": "Lulu Web Studio is a US-based digital agency offering custom website design, SEO, mobile app development, logo design, and custom scripting solutions for businesses of all sizes.",
+      "description": "Lulu Web Studio is a Philadelphia web design studio offering custom websites, SEO, Google and Meta ads management, mobile apps, logo design, and custom scripting for businesses in the Philadelphia area and across the US.",
       "email": "info@luluwebstudio.com",
-      "areaServed": {
-        "@type": "Country",
-        "name": "United States"
-      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Philadelphia",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Pennsylvania"
+          }
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bucks County, Pennsylvania"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Montgomery County, Pennsylvania"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
       "sameAs": [
         "https://www.linkedin.com/company/lulu-web-studio/"
       ],
@@ -65,8 +83,33 @@
               "url": "https://www.luluwebstudio.com/services/custom-scripting",
               "description": "API integrations, automation scripts, custom tooling, database scripting, and serverless functions"
             }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Google Ads Management",
+              "url": "https://www.luluwebstudio.com/services/google-ads",
+              "description": "Google Search and Local Services campaign setup, keyword and bid management, and conversion tracking"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meta Ads Management",
+              "url": "https://www.luluwebstudio.com/services/meta-ads",
+              "description": "Facebook and Instagram ad campaigns, creative, Meta Pixel tracking, and ongoing optimization"
+            }
           }
         ]
+      },
+      "telephone": "+1-215-948-2236",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
       }
     },
     {
@@ -74,7 +117,7 @@
       "@id": "https://www.luluwebstudio.com/#website",
       "name": "Lulu Web Studio",
       "url": "https://www.luluwebstudio.com",
-      "description": "Custom web design, SEO, mobile app development, and digital marketing for US businesses.",
+      "description": "Custom web design, SEO, and digital marketing from a Philadelphia studio.",
       "publisher": {
         "@id": "https://www.luluwebstudio.com/#business"
       }

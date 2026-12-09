@@ -2,9 +2,9 @@ import type {Metadata} from "next";
 import ServicesHero from "./components/ServicesHero";
 import ServicesGrid from "./components/ServicesGrid";
 
-const title = "Our Services | Web Design, SEO & App Development";
+const title = "Web Design, SEO & App Development Services";
 const description =
-  "Explore our comprehensive digital services: custom website design, SEO, mobile app development, logo design, and custom scripting solutions.";
+  "Custom website design, SEO, Google and Meta ads management, mobile app design, logo design, and custom scripting from Lulu Web Studio, a Philadelphia web design studio.";
 
 export const metadata: Metadata = {
   title,

@@ -4,7 +4,7 @@ import ContactBookingCta from "./components/ContactBookingCta";
 import ContactForm from "./components/ContactForm";
 import ContactReview from "./components/ContactReview";
 
-const title = "Contact Lulu Web Studio | Book a Call or Start Your Project";
+const title = "Contact Us | Book a Call or Start Your Project";
 const description =
   "Get in touch with Lulu Web Studio to start a website, app, or SEO project. Book a free general call or a paid debugging session, or send us a message.";
 

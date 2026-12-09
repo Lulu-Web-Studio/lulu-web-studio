@@ -2,7 +2,7 @@ import type {Metadata} from "next";
 import AboutHero from "./components/AboutHero";
 import AboutContent from "./components/AboutContent";
 
-const title = "About Lulu Web Studio | Our Team & Approach";
+const title = "About Our Philadelphia Web Design Studio";
 const description =
   "Meet Lulu Web Studio — a US-based team of designers, developers, and marketers building custom websites, apps, and SEO strategies for growing businesses.";
 

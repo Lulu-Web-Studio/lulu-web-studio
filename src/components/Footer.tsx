@@ -12,6 +12,7 @@ const locationLinks = cities.flatMap((city) => [
 
 const footerLinks = [
   {title: "Services", href: "/services"},
+  {title: "Pricing", href: "/pricing"},
   {title: "Projects", href: "/projects"},
   {title: "Blog", href: "/blog"},
   {title: "About", href: "/about"},
@@ -58,6 +59,7 @@ export const Footer: FunctionComponent = () => {
 
           {/* Contact */}
           <div className='flex flex-col items-center md:items-end space-y-1'>
+            <p className='text-white/80 text-sm md:text-base'>Based in Philadelphia, PA</p>
             <a
               href={`tel:${config.phoneNumber.replace(/[^\d+]/g, "")}`}
               className='text-white text-lg md:text-xl font-medium hover:opacity-70 transition-opacity duration-200'
